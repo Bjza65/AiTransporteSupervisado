@@ -1,0 +1,1225 @@
+|--- remainder__Hora <= 5.50
+|   |--- class: Baja
+|--- remainder__Hora >  5.50
+|   |--- remainder__Hora <= 19.50
+|   |   |--- remainder__Hora <= 15.50
+|   |   |   |--- categoricas__Estacion_E6 <= 0.50
+|   |   |   |   |--- categoricas__Estacion_E8 <= 0.50
+|   |   |   |   |   |--- remainder__Hora <= 9.50
+|   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.00
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.00
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- remainder__Hora >  9.50
+|   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 13
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 11
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 14.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  14.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |--- categoricas__Estacion_E8 >  0.50
+|   |   |   |   |   |--- remainder__Hora <= 9.50
+|   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 6.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  6.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- remainder__Hora >  9.50
+|   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 12.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  12.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 11.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  11.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 14.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  14.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 14.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  14.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |--- categoricas__Estacion_E6 >  0.50
+|   |   |   |   |--- remainder__Hora <= 9.50
+|   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 6.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__Hora >  6.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 8.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 7.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  7.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  8.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- remainder__Hora >  9.50
+|   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  12.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 14.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  14.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 12.00
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  12.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 11.00
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  11.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 11.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  11.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 12.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 10.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  10.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 11.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  11.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- remainder__Hora >  12.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 13.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  13.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 14.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  14.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |--- remainder__Hora >  15.50
+|   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |--- categoricas__Estacion_E6 <= 0.50
+|   |   |   |   |   |--- categoricas__Estacion_E8 <= 0.50
+|   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |--- categoricas__Estacion_E8 >  0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |--- categoricas__Estacion_E6 >  0.50
+|   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |--- remainder__Hora <= 18.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 16.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  16.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 17.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  17.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- remainder__Hora >  18.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |--- class: Media
+|   |--- remainder__Hora >  19.50
+|   |   |--- remainder__Hora <= 21.50
+|   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |--- categoricas__Estacion_E8 <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E6 <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E6 >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- categoricas__Estacion_E8 >  0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |--- class: Media
+|   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |--- categoricas__Estacion_E6 <= 0.50
+|   |   |   |   |   |--- categoricas__Estacion_E8 <= 0.50
+|   |   |   |   |   |   |--- categoricas__Estacion_E3 <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Alta
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- categoricas__Estacion_E3 >  0.50
+|   |   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |--- categoricas__Estacion_E8 >  0.50
+|   |   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Domingo >  0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- categoricas__Estacion_E6 >  0.50
+|   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado <= 0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Sabado >  0.50
+|   |   |   |   |   |   |   |   |--- remainder__Hora <= 20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- remainder__Hora >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |--- class: Media
+|   |   |--- remainder__Hora >  21.50
+|   |   |   |--- remainder__Hora <= 22.50
+|   |   |   |   |--- categoricas__Estacion_E1 <= 0.50
+|   |   |   |   |   |--- remainder__EventoCercano <= 0.50
+|   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E5 <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E7 >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__Estacion_E5 >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Miercoles >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Soleado >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- remainder__EventoCercano >  0.50
+|   |   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E6 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |   |--- categoricas__Estacion_E6 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Estacion_E2 >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |--- categoricas__Estacion_E1 >  0.50
+|   |   |   |   |   |--- remainder__EsFinSemana <= 0.50
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso <= 0.50
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes <= 0.50
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado <= 0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Viernes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |--- categoricas__Clima_Nublado >  0.50
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Martes >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |   |   |   |   |--- categoricas__DiaSemana_Jueves >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |   |--- categoricas__DiaSemana_Lunes >  0.50
+|   |   |   |   |   |   |   |   |--- class: Media
+|   |   |   |   |   |   |--- categoricas__Clima_Lluvioso >  0.50
+|   |   |   |   |   |   |   |--- class: Baja
+|   |   |   |   |   |--- remainder__EsFinSemana >  0.50
+|   |   |   |   |   |   |--- class: Baja
+|   |   |   |--- remainder__Hora >  22.50
+|   |   |   |   |--- class: Baja
