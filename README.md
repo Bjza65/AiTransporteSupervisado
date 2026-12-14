@@ -258,23 +258,6 @@ Los resultados demuestran la utilidad de los árboles de decisión para estudiar
 
 El desarrollo también permitió aplicar conceptos de preparación de datos, entrenamiento, validación, evaluación y control de versiones mediante GitHub.
 
-## 11. Integrantes
-
-Proyecto desarrollado por un equipo de tres integrantes como parte de la actividad académica de Inteligencia Artificial.
-
-- Integrante 1: [Nombre completo]
-- Integrante 2: [Nombre completo]
-- Integrante 3: [Nombre completo]
-
-## 12. Recursos del proyecto
-
-**Repositorio GitHub:**
-
-https://github.com/Bjza65/AiTransporteSupervisado
-
-**Video de presentación:** [Agregar enlace cuando esté publicado]
-
-**Institución:** [Nombre de la universidad]
 
 
 
