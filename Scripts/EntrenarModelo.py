@@ -292,17 +292,26 @@ def guardar_resultados(modelo, X_prueba, y_prueba):
     ) as archivo:
         archivo.write(reglas)
 
-    # Visualizar árbol
-    plt.figure(figsize=(22, 12))
+
+    # Visualizar árbol (primeros 3 niveles)
+    plt.figure(figsize=(24, 12))
 
     plot_tree(
         arbol,
-        feature_names=nombres,
+        feature_names=list(nombres),
         class_names=arbol.classes_,
         filled=True,
         rounded=True,
-        fontsize=8
+        max_depth=3,
+        fontsize=9
     )
+
+    plt.title(
+        "Árbol de decisión - Primeros 3 niveles",
+        fontsize=16
+    )
+
+    plt.tight_layout()
 
     plt.savefig(
         directorio / "ArbolDecision.png",
@@ -311,6 +320,7 @@ def guardar_resultados(modelo, X_prueba, y_prueba):
     )
 
     plt.close()
+
 
     # Matriz de confusión
     predicciones = modelo.predict(X_prueba)
